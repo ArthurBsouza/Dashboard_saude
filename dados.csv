@@ -1,0 +1,101 @@
+VTR,Viatura,Cidade,Atendimentos,Remocao
+VTR-001,Ambulância,Araruama,53,6
+VTR-002,Ambulância,Magé,111,34
+VTR-003,Ambulância,Belford Roxo,198,5
+VTR-004,Resgate,Rio de Janeiro,84,6
+VTR-005,Resgate,Maricá,162,34
+VTR-006,Ambulância,Cabo Frio,114,26
+VTR-007,Ambulância,Nova Iguaçu,75,18
+VTR-008,Ambulância,Itaboraí,74,18
+VTR-009,Resgate,Angra dos Reis,67,31
+VTR-010,Ambulância,Nilópolis,53,14
+VTR-011,Resgate,Angra dos Reis,176,27
+VTR-012,Ambulância,Queimados,42,19
+VTR-013,Ambulância,Rio de Janeiro,29,14
+VTR-014,Ambulância,Angra dos Reis,168,79
+VTR-015,Resgate,Duque de Caxias,172,13
+VTR-016,Ambulância,Niterói,164,22
+VTR-017,Ambulância,Itaboraí,194,12
+VTR-018,Resgate,Mesquita,29,13
+VTR-019,Resgate,Nilópolis,193,54
+VTR-020,Ambulância,Maricá,159,79
+VTR-021,Resgate,Duque de Caxias,167,79
+VTR-022,Resgate,Niterói,39,11
+VTR-023,Ambulância,Angra dos Reis,27,10
+VTR-024,Resgate,Nilópolis,111,47
+VTR-025,Resgate,Angra dos Reis,83,14
+VTR-026,Ambulância,São Gonçalo,74,15
+VTR-027,Ambulância,Mesquita,155,20
+VTR-028,Ambulância,Angra dos Reis,70,5
+VTR-029,Ambulância,Rio de Janeiro,167,20
+VTR-030,Ambulância,Angra dos Reis,140,30
+VTR-031,Resgate,Rio de Janeiro,34,7
+VTR-032,Resgate,Angra dos Reis,85,36
+VTR-033,Ambulância,Queimados,177,9
+VTR-034,Ambulância,Duque de Caxias,162,37
+VTR-035,Ambulância,Niterói,84,32
+VTR-036,Resgate,Itaboraí,36,12
+VTR-037,Resgate,Maricá,128,31
+VTR-038,Ambulância,Duque de Caxias,94,13
+VTR-039,Ambulância,Araruama,110,24
+VTR-040,Ambulância,Araruama,72,33
+VTR-041,Ambulância,Nova Iguaçu,200,52
+VTR-042,Ambulância,Angra dos Reis,156,5
+VTR-043,Ambulância,Rio de Janeiro,35,7
+VTR-044,Ambulância,Cabo Frio,30,9
+VTR-045,Ambulância,Duque de Caxias,113,5
+VTR-046,Ambulância,Niterói,61,6
+VTR-047,Ambulância,Queimados,114,9
+VTR-048,Resgate,Itaboraí,121,18
+VTR-049,Resgate,São Gonçalo,126,56
+VTR-050,Resgate,Niterói,98,47
+VTR-051,Ambulância,Queimados,47,19
+VTR-052,Resgate,Itaboraí,81,17
+VTR-053,Ambulância,Duque de Caxias,113,22
+VTR-054,Ambulância,Magé,152,11
+VTR-055,Ambulância,Araruama,22,9
+VTR-056,Resgate,Rio de Janeiro,102,33
+VTR-057,Resgate,Nova Iguaçu,196,21
+VTR-058,Resgate,Maricá,70,31
+VTR-059,Resgate,Mesquita,87,26
+VTR-060,Resgate,Itaboraí,155,41
+VTR-061,Resgate,Duque de Caxias,49,18
+VTR-062,Ambulância,Niterói,45,5
+VTR-063,Ambulância,Araruama,165,80
+VTR-064,Ambulância,Niterói,30,14
+VTR-065,Resgate,Queimados,83,38
+VTR-066,Ambulância,Maricá,134,39
+VTR-067,Ambulância,Niterói,105,28
+VTR-068,Ambulância,Rio de Janeiro,187,32
+VTR-069,Ambulância,Maricá,49,14
+VTR-070,Resgate,Mesquita,173,68
+VTR-071,Ambulância,Araruama,146,33
+VTR-072,Resgate,São Gonçalo,104,21
+VTR-073,Resgate,Itaboraí,115,26
+VTR-074,Resgate,Angra dos Reis,119,49
+VTR-075,Resgate,Magé,140,23
+VTR-076,Ambulância,Queimados,24,9
+VTR-077,Resgate,Nilópolis,70,24
+VTR-078,Resgate,Belford Roxo,155,65
+VTR-079,Resgate,Mesquita,47,18
+VTR-080,Ambulância,Rio de Janeiro,118,36
+VTR-081,Resgate,São Gonçalo,38,7
+VTR-082,Ambulância,Nova Iguaçu,60,25
+VTR-083,Resgate,Angra dos Reis,83,19
+VTR-084,Ambulância,Belford Roxo,182,38
+VTR-085,Ambulância,São Gonçalo,57,28
+VTR-086,Resgate,Itaboraí,194,19
+VTR-087,Ambulância,Itaboraí,173,62
+VTR-088,Resgate,São Gonçalo,84,21
+VTR-089,Ambulância,Queimados,91,31
+VTR-090,Resgate,Itaboraí,195,35
+VTR-091,Ambulância,Angra dos Reis,27,13
+VTR-092,Resgate,Queimados,180,59
+VTR-093,Resgate,Niterói,193,40
+VTR-094,Resgate,Cabo Frio,111,10
+VTR-095,Ambulância,Mesquita,79,19
+VTR-096,Ambulância,Duque de Caxias,126,42
+VTR-097,Resgate,Magé,182,51
+VTR-098,Resgate,Belford Roxo,180,35
+VTR-099,Ambulância,Queimados,143,34
+VTR-100,Resgate,Queimados,127,35
